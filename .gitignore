@@ -1,0 +1,18 @@
+# Локальное состояние KiCad и резервные копии
+*.kicad_prl
+*.lck
+~*
+fp-info-cache
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+
+# Исходные 16-битные снимки и PSD-сборка. В репозиторий они не входят:
+# файл больше 100 МБ GitHub не принимает, а PSD здесь 3.5 ГБ.
+BoardPic/
+
+# Служебное
+Thumbs.db
+Desktop.ini
+.DS_Store
