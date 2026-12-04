@@ -22,51 +22,57 @@
 
 Свои посадки — в [`reverse/custom_footprints.pretty`](reverse/custom_footprints.pretty). Таблица библиотек смотрит только туда, путь относительно проекта.
 
-Порядок слоёв в стеке пока не подписан. Ниже снимки как есть: две стороны с компонентами и четыре кадра внутренних слоёв, два после зачистки и два со снятой маской.
+Стек платы: Top, Bottom, Inner 1…4. Снимки ниже в этом порядке.
 
 ## Фото
 
 Кадр 7100×4815. В репозитории — 8-битный PNG того же размера: исходные 16-битные файлы по 150–195 МБ, GitHub файл больше 100 МБ не принимает. Рядом в `photos/preview` лежат уменьшенные JPEG, чтобы страница открывалась без полусотни мегабайт.
 
-### Сторона с BGA
+### 1. Top
 
-Крупная площадка под NT96660 и прямоугольный корпус рядом, компоненты ещё на плате. Разъёмы по нижнему краю.
+Компоненты на верхней стороне: NT96660, соседний BGA, разъёмы по нижнему краю.
 
-![Сторона с двумя BGA](photos/preview/01-components-bga.jpg)
+![Top](photos/preview/01-components-bga.jpg)
 
 [Полный кадр](photos/01-components-bga.png)
 
-### Сторона со шлейфом
+### 2. Bottom
 
-Обвязка, электролиты и плоский шлейф.
+Нижняя сторона: обвязка, электролиты и плоский шлейф.
 
-![Сторона со шлейфом](photos/preview/02-components-flex.jpg)
+![Bottom](photos/preview/02-components-flex.jpg)
 
 [Полный кадр](photos/02-components-flex.png)
 
-### Внутренний слой, зачищен, в основном полигон
+### 3. Inner 1
 
-![Зачищенный слой, полигон](photos/preview/03-inner-sanded-plane.jpg)
+Первый внутренний слой.
+
+![Inner 1](photos/preview/03-inner-sanded-plane.jpg)
 
 [Полный кадр](photos/03-inner-sanded-plane.png)
 
-### Внутренний слой, маска снята
+### 4. Inner 2
 
-![Дорожки внутреннего слоя](photos/preview/04-inner-traces-a.jpg)
+Второй внутренний слой.
+
+![Inner 2](photos/preview/04-inner-traces-a.jpg)
 
 [Полный кадр](photos/04-inner-traces-a.png)
 
-### Внутренний слой, зачищен, дорожки видны через царапины
+### 5. Inner 3
 
-![Зачищенный слой с дорожками](photos/preview/05-inner-sanded-traces.jpg)
+Третий внутренний слой.
+
+![Inner 3](photos/preview/05-inner-sanded-traces.jpg)
 
 [Полный кадр](photos/05-inner-sanded-traces.png)
 
-### Второй слой со снятой маской
+### 6. Inner 4
 
-Рисунок дорожек другой, это не повтор кадра выше.
+Четвёртый внутренний слой.
 
-![Второй слой со снятой маской](photos/preview/06-inner-traces-b.jpg)
+![Inner 4](photos/preview/06-inner-traces-b.jpg)
 
 [Полный кадр](photos/06-inner-traces-b.png)
 
