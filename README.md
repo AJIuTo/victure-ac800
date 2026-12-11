@@ -1,4 +1,5 @@
 # Victure AC800
+Victure AC800 PCB reverse engineering, Novatek NT96660BG-H, Sony IMX078 pinout & layer scans
 
 Независимый реверс платы экшен-камеры Victure AC800. На плате стоит Novatek NT96660BG-H. По руководству камеры сенсор — Sony IMX078; отдельной посадкой он в этот проект пока не вынесен.
 
